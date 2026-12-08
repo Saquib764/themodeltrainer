@@ -2,6 +2,15 @@ div.description {
   font-style: italic;
 }
 
+.navbar-brand img {
+  max-height: 2rem;
+  width: auto;
+}
+
+.navbar .quarto-color-scheme-toggle .bi::before {
+  filter: brightness(0) invert(1);
+}
+
 .quarto-figure > figure {
   margin-top: 0.5rem;
 }
