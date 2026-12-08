@@ -1,0 +1,32 @@
+---
+title: "Setup"
+---
+
+## Repository layout
+
+- `course/` is this website.
+- The repository root is for model-training code.
+
+## Run the site locally
+
+From the `course` folder:
+
+```bash
+quarto preview
+```
+
+`quarto render` writes the site to `_site/` without starting a preview server. `_site/` and `.quarto/` stay out of git.
+
+## Publish on GitHub Pages
+
+The published site is [https://saquib764.github.io/themodeltrainer/](https://saquib764.github.io/themodeltrainer/).
+
+Run this once from `course/` to create the `gh-pages` branch and `_publish.yml`:
+
+```bash
+quarto publish gh-pages
+```
+
+Commit `_publish.yml`. After that, `.github/workflows/publish.yml` at the repository root republishes this folder when you push changes under `course/` to `main`. Workflows need **Read and write** permission under **Settings → Actions → General**.
+
+The full command list is in `course/README.md`.

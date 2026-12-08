@@ -1,0 +1,52 @@
+project:
+  type: website
+  render:
+    - "*.qmd"
+    - "Lessons/*.qmd"
+    - "Resources/*.qmd"
+  preview:
+    port: 3000
+    browser: false
+
+format:
+  html:
+    respect-user-color-scheme: true
+    theme:
+      light:
+        - cosmo
+        - theme-light.scss
+      dark:
+        - darkly
+        - theme-dark.scss
+    css: styles.css
+    toc: true
+
+website:
+  title: "The Model Trainer"
+  description: "A course site for training models. Lessons live here; training code stays in the repository root."
+  site-url: https://saquib764.github.io/themodeltrainer/
+  favicon: images/logo.png
+  twitter-card: true
+  open-graph: true
+  reader-mode: true
+  page-navigation: true
+  repo-branch: main
+  repo-url: https://github.com/Saquib764/themodeltrainer
+  repo-actions: [issue]
+  navbar:
+    logo: images/logo.png
+    logo-alt: "The Model Trainer"
+    background: primary
+    search: true
+    right:
+      - icon: github
+        href: https://github.com/Saquib764/themodeltrainer
+        aria-label: GitHub
+      - icon: instagram
+        href: https://www.instagram.com/the_model_trainer/
+        aria-label: Instagram
+  sidebar:
+    style: floating
+
+metadata-files:
+  - sidebar.yml

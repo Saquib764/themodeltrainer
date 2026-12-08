@@ -1,0 +1,25 @@
+---
+title: "1: Hello, world"
+---
+
+Hello, world.
+
+This is the first lesson. Later lessons use this same page shape: a short opening, the work for the lesson, then a resources list.
+
+## What you will do
+
+Read this page and confirm the course layout:
+
+- The blue bar at the top is the site navbar, with search and a link to the repository.
+- **Lessons** in the left sidebar is where each lesson lives.
+- The headings on this page appear in the table of contents.
+
+## Resources
+
+- [Setup](../Resources/setup.qmd) — how to preview this site and publish it.
+- Training code for the course will live in the repository root, outside `course/`.
+
+## Links
+
+- [Welcome](../index.qmd)
+- [Repository](https://github.com/Saquib764/themodeltrainer)

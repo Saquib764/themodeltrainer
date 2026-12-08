@@ -1,0 +1,34 @@
+---
+title: "The Model Trainer"
+description: "A course site for training models. Lessons live here; training code stays in the repository root."
+---
+
+:::{.callout-tip}
+## Start here
+
+Open **Lessons** in the sidebar and begin with lesson 1.
+:::
+
+::: {layout="[40,60]"}
+
+### On this site
+
+Lessons and notes for the course. Use the sidebar to move between the welcome page, each lesson, and the resource pages.
+
+### In the repository
+
+Model-training code stays in the repository root, next to this `course` folder. This website is only the course pages.
+
+:::
+
+## Welcome
+
+Each lesson is its own page, listed under **Lessons**. The sidebar stays on the left, the lesson is in the center, and the headings for that page show up as a table of contents on the right.
+
+Lesson 1 is a hello-world page so the layout is in place before the training lessons are written.
+
+## How do I get started?
+
+Click **Lessons** in the sidebar, then open **1: Hello, world**.
+
+When you want to run the site yourself, open **Setup** under **Resources**.

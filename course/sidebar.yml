@@ -1,0 +1,11 @@
+website:
+  sidebar:
+    contents:
+      - text: Welcome
+        href: index.qmd
+      - section: Lessons
+        contents:
+          - Lessons/lesson1.qmd
+      - section: Resources
+        contents:
+          - Resources/setup.qmd
