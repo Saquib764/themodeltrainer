@@ -1,0 +1,120 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "The Model Trainer",
+    "section": "",
+    "text": "TipStart here\n\n\n\nOpen Lessons in the sidebar and begin with lesson 1.",
+    "crumbs": [
+      "Welcome"
+    ]
+  },
+  {
+    "objectID": "index.html#welcome",
+    "href": "index.html#welcome",
+    "title": "The Model Trainer",
+    "section": "Welcome",
+    "text": "Welcome\nEach lesson is its own page, listed under Lessons. The sidebar stays on the left, the lesson is in the center, and the headings for that page show up as a table of contents on the right.\nLesson 1 is a hello-world page so the layout is in place before the training lessons are written.",
+    "crumbs": [
+      "Welcome"
+    ]
+  },
+  {
+    "objectID": "index.html#how-do-i-get-started",
+    "href": "index.html#how-do-i-get-started",
+    "title": "The Model Trainer",
+    "section": "How do I get started?",
+    "text": "How do I get started?\nClick Lessons in the sidebar, then open 1: Hello, world.\nWhen you want to run the site yourself, open Setup under Resources.",
+    "crumbs": [
+      "Welcome"
+    ]
+  },
+  {
+    "objectID": "Lessons/lesson1.html",
+    "href": "Lessons/lesson1.html",
+    "title": "1: Hello, world",
+    "section": "",
+    "text": "Hello, world.\nThis is the first lesson. Later lessons use this same page shape: a short opening, the work for the lesson, then a resources list.",
+    "crumbs": [
+      "Lessons",
+      "1: Hello, world"
+    ]
+  },
+  {
+    "objectID": "Lessons/lesson1.html#what-you-will-do",
+    "href": "Lessons/lesson1.html#what-you-will-do",
+    "title": "1: Hello, world",
+    "section": "What you will do",
+    "text": "What you will do\nRead this page and confirm the course layout:\n\nThe blue bar at the top is the site navbar, with search and a link to the repository.\nLessons in the left sidebar is where each lesson lives.\nThe headings on this page appear in the table of contents.",
+    "crumbs": [
+      "Lessons",
+      "1: Hello, world"
+    ]
+  },
+  {
+    "objectID": "Lessons/lesson1.html#resources",
+    "href": "Lessons/lesson1.html#resources",
+    "title": "1: Hello, world",
+    "section": "Resources",
+    "text": "Resources\n\nSetup — how to preview this site and publish it.\nTraining code for the course will live in the repository root, outside course/.",
+    "crumbs": [
+      "Lessons",
+      "1: Hello, world"
+    ]
+  },
+  {
+    "objectID": "Lessons/lesson1.html#links",
+    "href": "Lessons/lesson1.html#links",
+    "title": "1: Hello, world",
+    "section": "Links",
+    "text": "Links\n\nWelcome\nRepository",
+    "crumbs": [
+      "Lessons",
+      "1: Hello, world"
+    ]
+  },
+  {
+    "objectID": "Resources/setup.html",
+    "href": "Resources/setup.html",
+    "title": "Setup",
+    "section": "",
+    "text": "course/ is this website.\nThe repository root is for model-training code.",
+    "crumbs": [
+      "Resources",
+      "Setup"
+    ]
+  },
+  {
+    "objectID": "Resources/setup.html#repository-layout",
+    "href": "Resources/setup.html#repository-layout",
+    "title": "Setup",
+    "section": "",
+    "text": "course/ is this website.\nThe repository root is for model-training code.",
+    "crumbs": [
+      "Resources",
+      "Setup"
+    ]
+  },
+  {
+    "objectID": "Resources/setup.html#run-the-site-locally",
+    "href": "Resources/setup.html#run-the-site-locally",
+    "title": "Setup",
+    "section": "Run the site locally",
+    "text": "Run the site locally\nFrom the course folder:\nquarto preview\nquarto render writes the site to _site/ without starting a preview server. _site/ and .quarto/ stay out of git.",
+    "crumbs": [
+      "Resources",
+      "Setup"
+    ]
+  },
+  {
+    "objectID": "Resources/setup.html#publish-on-github-pages",
+    "href": "Resources/setup.html#publish-on-github-pages",
+    "title": "Setup",
+    "section": "Publish on GitHub Pages",
+    "text": "Publish on GitHub Pages\nThe published site is https://saquib764.github.io/themodeltrainer/.\nRun this once from course/ to create the gh-pages branch and _publish.yml:\nquarto publish gh-pages\nCommit _publish.yml. After that, .github/workflows/publish.yml at the repository root republishes this folder when you push changes under course/ to main. Workflows need Read and write permission under Settings → Actions → General.\nThe full command list is in course/README.md.",
+    "crumbs": [
+      "Resources",
+      "Setup"
+    ]
+  }
+]
