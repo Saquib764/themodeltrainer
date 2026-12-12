@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "llm-moe-progressive"
+version = "0.1.0"
+description = "Tiny tied-embedding GPT-style LM on TinyStories (progressive MoE scaffold)"
+requires-python = ">=3.11"
+dependencies = [
+  "datasets>=3.0.0",
+  "huggingface_hub>=0.26.0",
+  "numpy>=1.26.0",
+  "pyyaml>=6.0.2",
+  "tensorboard>=2.18.0",
+  "torch>=2.14.0,<2.15",
+  "tqdm>=4.66.0",
+  "transformers>=4.46.0",
+]
+
+[project.scripts]
+llm-moe = "cli:main"
+
+[tool.hatch.build.targets.wheel]
+dev-mode-dirs = ["."]
+only-include = [
+  "cli.py",
+  "config.py",
+  "config.yaml",
+  "test_data/stories.jsonl",
+  "data.py",
+  "model.py",
+  "preview.py",
+  "train.py",
+  "test.py",
+  "infer.py",
+  "predict_loss.py",
+]
+
+[tool.uv]
+package = true
