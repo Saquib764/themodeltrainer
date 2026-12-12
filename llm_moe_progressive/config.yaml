@@ -1,4 +1,4 @@
-model: stage_1
+model: stage_2
 models:
   defaults:
     vocab_size: 50257
@@ -8,7 +8,7 @@ models:
     pos_encoding: rope
     rope_theta: 50000
     init_std: 0.02
-    seq_len: 512
+    seq_len: 256
     prelude:
       layers: 2
     coda:
@@ -31,6 +31,32 @@ models:
       loops_train:
       - 2
       - 5
+  stage_2:
+    d_model: 128
+    d_ff: 512
+    n_head: 4
+    moe:
+      num_experts: 8
+      top_k: 2
+      num_routers: 1
+      aux_loss_coef: 0.01
+    cores:
+    - layers: 3
+      loops_train:
+      - 2
+      - 4
+    - layers: 3
+      loops_train:
+      - 2
+      - 4
+    - layers: 4
+      loops_train:
+      - 2
+      - 5
+    - layers: 4
+      loops_train:
+      - 2
+      - 5
 hf_cache: hf_cache
 data:
   dataset: roneneldan/TinyStories
@@ -48,8 +74,8 @@ train:
   session_dir: training_session_1
   log_dir: tb
   steps: 15000
-  batch_size: 4
-  gradient_accumulation: 4
+  batch_size: 2
+  gradient_accumulation: 5
   learning_rate: 0.001
   min_learning_rate: 0.0001
   warmup_steps: 100
@@ -64,10 +90,10 @@ train:
   dtype: fp32
   init_checkpoint: null
   resume: true
-  save_steps: 200
+  save_steps: 100
   eval_steps: 100
   eval_batches: 20
-  sample_steps: 200
+  sample_steps: 100
   sample_prompt: Once upon a time
   sample_tokens: 64
   sample_temperature: 0.8
@@ -91,5 +117,10 @@ infer:
   seed: 0
   core_loops:
     stage_1:
-    - 1
     - 2
+    - 4
+    stage_2:
+    - 2
+    - 2
+    - 4
+    - 4
